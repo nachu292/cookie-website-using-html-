@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumbs - Cookie Shop</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #fff8f2;
+            color: #4b2e05;
+        }
+
+        header {
+            background-color: #f5c16c;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 28px;
+            color: #4b2e05;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #4b2e05;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1607083204783-efc8e3d1d64c?auto=format&fit=crop&w=1500&q=80');
+            height: 90vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero h2 {
+            font-size: 60px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-top: 15px;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        .shop {
+            padding: 60px 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .cookie-card {
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .cookie-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .cookie-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .cookie-card h3 {
+            padding: 15px;
+            font-size: 22px;
+        }
+
+        .cookie-card p {
+            padding: 0 15px 15px;
+            color: #7a5b3e;
+        }
+
+        .buy-btn {
+            display: block;
+            text-align: center;
+            background-color: #f5c16c;
+            color: #4b2e05;
+            margin: 15px;
+            padding: 10px 0;
+            border-radius: 10px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+
+        .buy-btn:hover {
+            background-color: #e8a944;
+        }
+
+        footer {
+            background-color: #f5c16c;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Sweet Crumbs</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Freshly Baked Cookies</h2>
+        <p>Delight in every bite — handcrafted with love and butter!</p>
+    </section>
+
+    <section id="shop" class="shop">
+        <div class="cookie-card">
+            <img src="https://images.unsplash.com/photo-1606312619347-0029b5b38e0b?auto=format&fit=crop&w=800&q=80"
+                alt="Chocolate Chip Cookies">
+            <h3>Chocolate Chip Cookies</h3>
+            <p>Classic cookies loaded with gooey chocolate chips.</p>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+
+        <div class="cookie-card">
+            <img src="https://images.unsplash.com/photo-1612198795661-99f8d7dcdcf2?auto=format&fit=crop&w=800&q=80"
+                alt="Oatmeal Raisin Cookies">
+            <h3>Oatmeal Raisin Cookies</h3>
+            <p>Wholesome oats and juicy raisins baked to perfection.</p>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+
+        <div class="cookie-card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
+                alt="Peanut Butter Cookies">
+            <h3>Peanut Butter Cookies</h3>
+            <p>Rich and nutty cookies with that classic crisscross pattern.</p>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+
+        <div class="cookie-card">
+            <img src="https://images.unsplash.com/photo-1607082349250-7f3c63bba1ee?auto=format&fit=crop&w=800&q=80"
+                alt="Sugar Cookies">
+            <h3>Sugar Cookies</h3>
+            <p>Soft, buttery, and beautifully decorated with icing sugar.</p>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>Contact us at: hello@sweetcrumbs.com | Instagram: @sweetcrumbs</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.buy-btn').forEach(btn => {
+            btn.addEventListener('click', e => {
+                e.preventDefault();
+                alert('Thank you for your interest! Online ordering coming soon!');
+            });
+        });
+    </script>
+</body>
+
+</html>
